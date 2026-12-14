@@ -38,13 +38,29 @@
 
 <br/>
 
-[🚀 Getting Started](#-quick-start) · [✨ Features](#-features) · [🏗️ Architecture](#%EF%B8%8F-architecture) · [📸 Screenshots](#-screenshots) · [🛠️ Tech Stack](#%EF%B8%8F-tech-stack) · [☁️ Deploy](#%EF%B8%8F-deploy-on-vercel) · [🤝 Contributing](#-contributing)
+[🎬 Demo](#-demo-video) · [🚀 Getting Started](#-quick-start) · [✨ Features](#-features) · [🏗️ Architecture](#%EF%B8%8F-architecture) · [📸 Screenshots](#-screenshots) · [🛠️ Tech Stack](#%EF%B8%8F-tech-stack) · [☁️ Deploy](#%EF%B8%8F-deploy-on-vercel) · [🤝 Contributing](#-contributing)
 
 ---
 
 </div>
 
 <br/>
+
+## 🎬 Demo Video
+
+<div align="center">
+
+> *A quick look at Agentic Whiteboard (click to play)*
+
+<a href="public/demo/demo.mp4">
+  <img src="public/demo/demo-poster.jpg" alt="Agentic Whiteboard — Demo Video" width="100%" />
+</a>
+
+</div>
+
+<br/>
+
+---
 
 ## 📸 Screenshots
 
@@ -358,6 +374,7 @@ Agentic-AI-whiteboard/
 ├── proxy.ts                          # Clerk middleware (protects /dashboard)
 └── public/
     ├── logo.svg
+    ├── demo/                         # README demo video + poster
     └── screenshots/                  # README images
 ```
 
