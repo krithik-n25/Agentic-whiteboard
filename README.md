@@ -52,9 +52,7 @@
 
 > *A quick look at Agentic Whiteboard (click to play)*
 
-<a href="public/demo/demo.mp4">
   https://github.com/user-attachments/assets/166359c6-ccd3-4d28-aad9-3bde5028daed
-</a>
 
 </div>
 
